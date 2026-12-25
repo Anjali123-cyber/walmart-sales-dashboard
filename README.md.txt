@@ -1,22 +1,30 @@
-🛒 Walmart Sales Dashboard
 
-An interactive Power BI dashboard analyzing sales performance, customer behavior, and operational KPIs across Walmart branches. Created during my data analyst internship to derive actionable insights from retail data.
+# Walmart Sales Analysis Dashboard
 
-🔧 Tools & Technologies
-- Power BI
-- DAX
+## Project Overview
+ An interactive Power BI dashboard developed to analyse Walmart sales performance and present key business insights through visual reports.
+
+## Objectives
+- Monitor key sales performance indicators.
+- Analyse sales trends and business performance.
+- Identify patterns that can support business decisions.
+- Present findings through interactive visualisations.
+
+## Tools & Technologies
+- Microsoft Power BI
 - Power Query
-- Excel (for data preprocessing)
+- DAX
 
-🚀 Features
-- Branch-wise and category-wise sales trends
-- Monthly/quarterly performance visualization
-- KPI cards (Total Revenue, Gross Income, etc.)
-- Slicers for dynamic filtering
+## Key Features
+- KPI cards for monitoring business performance.
+- Interactive filters and visualisations.
+- Sales analysis and performance reporting.
+- Drill-through functionality for detailed analysis.
 
-📁 Dataset Source
-[Walmart Sales Dataset - Kaggle](https://www.kaggle.com/datasets/aungpyaeap/supermarket-sales)
+## Project Files
+- `Walmart-Sales.pbix` – Power BI dashboard.
+- `Walmart_screenshot.png` – Dashboard preview.
+- `walmart_dashboard.pdf` – Dashboard report.
 
-👩‍💻 Author
-**Anjali Sundaran**  
-[LinkedIn](https://linkedin.com/in/anjalisundaran) | [GitHub](https://github.com/Anjali123-cyber)
+## Skills Demonstrated
+ Data Analysis | Data Visualization | Power BI | DAX | Power Query | Dashboard Development
